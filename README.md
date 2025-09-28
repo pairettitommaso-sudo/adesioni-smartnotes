@@ -1,0 +1,1 @@
+# adesioni-smartnotes
